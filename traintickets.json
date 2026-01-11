@@ -1,0 +1,19 @@
+{
+  "ticketNumber": "IC1234567890",
+  "passengerName": "Jan Kowalski",
+  "from": "Warszawa Centralna",
+  "to": "Kraków Główny",
+  "departureTime": "2026-01-11T16:20:00",
+  "trainDetails": {
+    "trainNumber": 5302,
+    "category": "EIP",
+    "wagon": 14,
+    "seat": 55
+  },
+  "price": 169.00,
+  "isReduced": false,
+  "stations": [
+    "Warszawa Zachodnia",
+    "Kraków Główny"
+  ]
+}

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<transportationList>
+    <transport id="T01" type="private">
+        <name>Samochód osobowy</name>
+        <brand>Toyota Corolla</brand>
+        <fuelType>Hybrid</fuelType>
+        <specifications>
+            <engineCapacity unit="cm3">1798</engineCapacity>
+            <power unit="HP">140</power>
+        </specifications>
+        <usageFrequency>codziennie</usageFrequency>
+    </transport>
+
+    <transport id="T02" type="private">
+        <name>Rower górski</name>
+        <brand>Giant</brand>
+        <frameMaterial>Aluminium</frameMaterial>
+        <specifications>
+            <wheelSize unit="inch">29</wheelSize>
+            <weight unit="kg">13.5</weight>
+        </specifications>
+        <usageFrequency>rekreacyjnie</usageFrequency>
+    </transport>
+
+    <transport id="T03" type="public">
+        <name>Pociąg podmiejski</name>
+        <operator>Koleje Małopolskie</operator>
+        <lineName>SKA1</lineName>
+        <specifications>
+            <averageSpeed unit="km/h">80</averageSpeed>
+            <capacity unit="persons">250</capacity>
+        </specifications>
+        <usageFrequency>3 razy w tygodniu</usageFrequency>
+    </transport>
+</transportationList>

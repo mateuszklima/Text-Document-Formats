@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<email>
+    <metadata>
+        <sender>jan.kowalski@example.pl</sender>
+        <recipient>biuro.projektowe@firma.com</recipient>
+        <date>2026-01-11</date>
+        <time>14:30:00</time>
+    </metadata>
+    <subject>Aktualizacja projektu - Etap 1</subject>
+    <content>
+        <body>
+            Szanowni Państwo,
+
+            W załączniku przesyłam zaktualizowaną dokumentację dotyczącą pierwszego etapu naszego projektu. 
+            Proszę o naniesienie ewentualnych poprawek do końca tygodnia.
+
+            Z poważaniem,
+            Jan Kowalski
+        </body>
+    </content>
+    <priority>High</priority>
+</email>

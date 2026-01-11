@@ -1,0 +1,14 @@
+{
+  "brand": "Dell",
+  "model": "Inspiron 15",
+  "year": 2023,
+  "isTouchscreen": false,
+  "devices": ["touchpad","webcam"],
+  "weightKg": 1.65,
+  "hasBacklitKeyboard": true,
+  "processor": {
+    "manufacturer": "Intel",
+    "cores": 10,
+    "maxSpeedGHz": 4.6
+  }
+}
